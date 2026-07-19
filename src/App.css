@@ -1,0 +1,197 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+  background: #ebd29a;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #1976d2;
+  color: white;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.navbar h2 {
+  font-size: 18px;
+}
+
+.navbar input {
+  padding: 6px 10px;
+  border-radius: 20px;
+  border: none;
+  width: 200px;
+  max-width: 100%;
+}
+
+/* CONTAINER  */
+.container {
+  padding: 80px 100px 100px 100px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* CREATE BOX */
+.create-box {
+  background: #fff;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0,3,5,0.3);
+}
+
+.create-box h3 {
+  color: rgb(116, 110, 110);
+}
+
+.create-box textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+/* NOTES GRID */
+.notes {
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+/* NOTE CARD  */
+.note {
+  background-color: #fff;
+  color: #000;
+  padding: 25px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  word-break: break-word;
+  text-align: left;  
+}
+
+.note p {
+  font-size: 14px;
+}
+
+.note-number {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.note-text {
+  margin-bottom: 15px;
+}
+
+/* BUTTONS */
+button {
+  padding: 6px 10px;
+  margin: 5px 3px;
+  border: none;
+  cursor: pointer;
+}
+
+.create-box .buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+#addBtn {
+  background: #1976d2;
+  color: white;
+}
+
+#addBtn:hover {
+  background-color: #1e5791;
+}
+
+#cancelBtn {
+  background: #cfd2d4;
+  color: #000;
+}
+
+#cancelBtn:hover {
+  background-color: #a5adb9;
+}
+
+/* Note card buttons */
+.note .btns {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+  margin-top: 15px;
+}
+
+.edit {
+  background: blue;
+  color: white;
+}
+
+.delete {
+  background: red;
+  color: white;
+}
+
+.note-title {
+  color: #353232;
+  padding-top: 5px;
+  text-align: center;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .container {
+    padding: 80px 15px 20px 15px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar input {
+    width: 100%;
+  }
+
+  .notes {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .note {
+    padding: 15px;
+  }
+
+  .create-box textarea {
+    height: 80px;
+  }
+
+  button {
+    padding: 6px 10px;
+  }
+}
