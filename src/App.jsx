@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
-import Navbar from "./components/Navbar";
-import CreateNote from "./components/CreateNote";
-import NotesList from "./components/NoteList";
+import Navbar from "./Components/NavBar.jsx";
+import CreateNote from "./Components/CreateNote.jsx";
+import NotesList from "./Components/NoteList.jsx";
 import "./App.css";
 
 export default function App() {
